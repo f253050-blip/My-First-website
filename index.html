@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunrise Café — Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="https://media.istockphoto.com/id/1267681505/vector/coffee-logo-design-vector-illustration-vintage-coffee-logo-vector-design-concept-for-cafe.jpg?s=612x612&w=0&k=20&c=NVfktS2KBj-5xvzIKgl9CqA16yD7cnBSt3swLA7viKk=" alt="Sunrise Café Logo" class="logo">
+      <span class="brand-name">Sunrise Café</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="menu.html" class="nav-link">Menu <span id="fav-badge"></span></a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <div class="controls">
+      <button id="theme-toggle" class="icon-btn">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="slider" id="home-slider">
+        <div class="slide" data-index="0">
+          <img src="https://www.dubaiparksandresorts.com/sites/default/files/2024-11/DSC09435%201.JPG" alt="Cozy café interior">
+          <div class="slide-caption">
+            <h1 class="typewriter">Welcome to Sunrise Café</h1>
+            <p>Fresh coffee • Warm pastries • Calm vibes</p>
+            <a href="menu.html" class="btn">See Menu</a>
+          </div>
+        </div>
+        <div class="slide" data-index="1">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop" alt="Coffee cup">
+          <div class="slide-caption">
+            <h2>Warm Vibes</h2>
+            <p>Made with love — every cup.</p>
+          </div>
+        </div>
+        <div class="slide" data-index="2">
+          <img src="https://www.shutterstock.com/image-photo/cookies-donuts-cakes-cheesecakes-on-260nw-2585887899.jpg" alt="Fresh pastry">
+          <div class="slide-caption">
+            <h2>Fresh Pastries</h2>
+            <p>Daily baked goods to brighten your morning.</p>
+          </div>
+        </div>
+        <button class="slider-prev">‹</button>
+        <button class="slider-next">›</button>
+        <div class="slider-dots" id="slider-dots"></div>
+      </div>
+    </section>
+
+    <section class="content fade-in">
+      <h2>Start Your Day Right</h2>
+      <p>Sunrise Café is your neighborhood spot for premium coffee, delicious bakery treats, and a relaxed place to study or meet friends.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Sunrise Café · All rights reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

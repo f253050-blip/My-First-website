@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunrise Café — Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="https://media.istockphoto.com/id/1267681505/vector/coffee-logo-design-vector-illustration-vintage-coffee-logo-vector-design-concept-for-cafe.jpg?s=612x612&w=0&k=20&c=NVfktS2KBj-5xvzIKgl9CqA16yD7cnBSt3swLA7viKk=" alt="Sunrise Café Logo" class="logo">
+      <span class="brand-name">Sunrise Café</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="menu.html" class="nav-link">Menu</a>
+      <a href="contact.html" class="nav-link active">Contact</a>
+    </nav>
+    <div class="controls">
+      <button id="theme-toggle-contact" class="icon-btn">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="content fade-in contact-section">
+      <h1>Contact Us</h1>
+      <p>Have a question, feedback, or want to reserve a table? Send us a message below!</p>
+
+      <form class="contact-form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required placeholder="Your Name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required placeholder="Your Email">
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required placeholder="Your Message"></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Sunrise Café · All rights reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
